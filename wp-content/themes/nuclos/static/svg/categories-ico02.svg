@@ -1,0 +1,9 @@
+ <svg class='media__ico' id="categories-ico02" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 107 107">
+        <g id="Сгруппировать_116" transform="translate(2.5 2.5)">
+            <path id="Контур_61" d="M91,56.3V83A10,10,0,0,1,81,93H11A10,10,0,0,1,1,83V13A10,10,0,0,1,11,3H37.7"
+                  transform="translate(0 8)" fill="none" stroke="#8a8eb2" stroke-linecap="round" stroke-linejoin="round"
+                  stroke-width="7" fill-rule="evenodd"/>
+            <path id="Контур_62" d="M57,1,77,21,27,71H7V51Z" transform="translate(24 0)" fill="none" stroke="#8a8eb2"
+                  stroke-linecap="round" stroke-linejoin="round" stroke-width="7" fill-rule="evenodd"/>
+        </g>
+    </svg>

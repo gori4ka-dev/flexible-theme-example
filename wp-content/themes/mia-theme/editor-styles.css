@@ -1,0 +1,12 @@
+@font-face {
+    font-family: 'special_eliteregular';
+    src: url('../wp-stesad/static/fonts/SpecialElite/specialelite-regular-webfont.woff2') format('woff2'),
+    url('../wp-stesad/static/fonts/SpecialElite/specialelite-regular-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+
+}
+.o-block_text_sp {
+    color: #828287;
+    font-family: special_eliteregular,cursive;
+}

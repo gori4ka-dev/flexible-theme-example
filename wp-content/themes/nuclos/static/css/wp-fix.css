@@ -1,0 +1,49 @@
+.banner:not(.layout__banner_main) .banner__media {
+    position: relative;
+    position: absolute;
+    overflow: hidden;
+}
+
+.form-item__input.error,
+.form-item__input.wpcf7-not-valid {
+    border-color: #cc0000;
+    border-width: 2px;
+}
+
+.wpcf7-not-valid-tip {
+    display: none;
+}
+
+.wpcf7-exclusive-checkbox.wpcf7-not-valid .custom-check__ico_before {
+    border: 1px solid red;
+}
+
+.disable-link > a {
+    pointer-events: none;
+}
+
+.custom-check.error .custom-check__ico.custom-check__ico_before {
+    opacity: 1;
+    border: 1px solid red;
+}
+
+.custom-check__input.error + label + .custom-check__ico.custom-check__ico_before {
+    opacity: 1;
+    border: 1px solid red;
+}
+
+/**Sprach switcher**/
+
+.header__language .language__item,
+.header__language .language__item:not(:last-child):before{
+
+    display: none;
+}
+
+
+.header__language .language__item:not(:last-child) {
+
+    display: block;
+}
+
+/**Sprach switcher**/

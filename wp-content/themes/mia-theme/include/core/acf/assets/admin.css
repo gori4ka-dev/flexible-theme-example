@@ -1,0 +1,199 @@
+/*****************************************************************
+ ******************** Preview Layout *****************************
+ *****************************************************************/
+.acf-fc-popup .preview {
+    position: absolute;
+    right: 100%;
+    margin-right: 0px;
+    top: 0;
+    background: #383c44;
+    min-height: 100%;
+    border-radius: 5px;
+    align-content: center;
+    display: grid;
+}
+
+.acf-fc-popup .preview .inner-preview {
+    padding: 10px;
+}
+
+.acf-fc-popup .preview img {
+    display: block;
+    width: 520px;
+}
+
+.acf-tooltip.acf-fc-popup ul {
+    height: 300px;
+    overflow-y: scroll;
+}
+
+.acf-tooltip.acf-fc-popup ul::-webkit-scrollbar-track {
+    -webkit-box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3);
+    background-color: #F5F5F5;
+}
+
+.acf-tooltip.acf-fc-popup ul::-webkit-scrollbar {
+    width: 6px;
+    background-color: #F5F5F5;
+}
+
+.acf-tooltip.acf-fc-popup ul::-webkit-scrollbar-thumb {
+    background-color: #000000;
+}
+
+
+/****************************************************************
+******************** Hide Layout ********************************
+*****************************************************************/
+.acf-icon.acf-hide-layout:before {
+    content: '\f530';
+    font-family: inherit;
+}
+
+.acf-layout-hidden .acf-icon.acf-hide-layout:before {
+    content: '\f177';
+    font-family: inherit;
+}
+
+.acf-flexible-content .layout .acf-fc-layout-controls .acf-icon.acf-hide-layout {
+    visibility: hidden;
+}
+
+.acf-flexible-content .layout:hover .acf-fc-layout-controls .acf-icon.acf-hide-layout,
+.acf-flexible-content .layout.-hover .acf-fc-layout-controls .acf-icon.acf-hide-layout {
+    visibility: visible;
+}
+
+/* Make hidden layout look "hidden" */
+.acf-layout-hidden .acf-fields {
+    opacity: 0.7;
+}
+
+.acf-layout-hidden .acf-fc-layout-handle {
+    background: rgba(0, 0, 0, .02);
+    opacity: .7;
+}
+
+
+/*Admin Category Tree*/
+
+/* Generate Tree View for Categories */
+
+/* removes the 'to primary term'-link */
+ul.categorychecklist .wpseo-make-primary-term {
+    display: none;
+}
+
+ul.categorychecklist li.is-parent > label {
+    font-weight: bold;
+}
+
+ul.categorychecklist li ul.children {
+    display: none;
+}
+
+ul.categorychecklist li.open > ul.children {
+    display: block;
+}
+
+ul.categorychecklist .toggler {
+    float: right;
+    color: #666;
+    padding-top: 5px;
+    font: 400 14px/1 dashicons !important;
+    cursor: pointer;
+}
+
+ul.categorychecklist .counter {
+    float: right;
+    color: #666;
+    font-size: 11px;
+    line-height: 22px;
+    cursor: pointer;
+}
+
+ul.categorychecklist li.open > .toggler::after {
+    content: " \f460";
+}
+
+ul.categorychecklist .toggler::after {
+    content: " \f132";
+}
+
+
+/* for Gutenberg-Editor */
+div.editor-post-taxonomies__hierarchical-terms-choice.is-parent > div > div > label {
+    font-weight: bold;
+}
+
+/*div.editor-post-taxonomies__hierarchical-terms-subchoices {
+  display: none;
+}*/
+
+div.editor-post-taxonomies__hierarchical-terms-choice.open > div.editor-post-taxonomies__hierarchical-terms-subchoices {
+    display: none;
+}
+
+div.editor-post-taxonomies__hierarchical-terms-choice.open > div.editor-post-taxonomies__hierarchical-terms-subchoices {
+    display: block;
+}
+
+.editor-post-taxonomies__hierarchical-terms-choice .toggler,
+.editor-post-taxonomies__hierarchical-terms-subchoices .toggler {
+    float: right;
+    color: #666;
+    padding-top: 5px;
+    font: 400 14px/1 dashicons !important;
+    cursor: pointer;
+}
+
+.editor-post-taxonomies__hierarchical-terms-choice .counter,
+.editor-post-taxonomies__hierarchical-terms-subchoices .counter {
+    float: right;
+    color: #666;
+    font-size: 11px;
+    line-height: 22px;
+    cursor: pointer;
+}
+
+.editor-post-taxonomies__hierarchical-terms-choice div.editor-post-taxonomies__hierarchical-terms-choice.open > .toggler::after {
+    content: " \f460";
+}
+
+.editor-post-taxonomies__hierarchical-terms-choice .toggler::after,
+.editor-post-taxonomies__hierarchical-terms-subchoices .toggler::after {
+    content: " \f132";
+}
+
+.acf-flexible-content .layout .acf-fc-layout-order {
+    margin-right: 112px !important;
+}
+
+.acf-flexible-content .layout .acf-fc-layout-order + .thumbnail {
+    display: inline-block;
+    position: absolute;
+    left: 33px;
+    border: 1px solid black;
+    bottom: 3px;
+}
+
+.acf-flexible-content .layout .acf-fc-layout-order + .thumbnail img {
+    width: 100px;
+    height: 36px;
+}
+
+.acf-flexible-content .layout .acf-fc-layout-order + .thumbnail img:hover {
+
+}
+.acf-postbox .acf-flexible-content .layout .acf-fc-layout-order + .thumbnail + .dashicons-admin-generic {
+    color: #72777c;
+    font-size: 16px;
+    line-height: 22px;
+    height: 18px;
+    width: 1.62rem;
+    position: relative;
+    visibility: hidden;
+}
+.acf-postbox .acf-flexible-content .layout:hover .acf-fc-layout-order + .thumbnail + .dashicons-admin-generic{
+    visibility: visible;
+}

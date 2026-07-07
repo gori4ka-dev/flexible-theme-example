@@ -1,0 +1,44 @@
+ <svg class='media__ico' id="faq-ico06" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 130.462 123.5">
+        <g id="Сгруппировать_113" transform="translate(0.75 -0.95)">
+            <path id="Контур_49"
+                  d="M74.72,2.7H7.553A6.644,6.644,0,0,0,1,9.458V93.417A6.469,6.469,0,0,0,7.553,99.97H121.41a6.469,6.469,0,0,0,6.553-6.553V9.458A6.469,6.469,0,0,0,121.41,2.9L74.72,2.7ZM9.191,80.106H127.962"
+                  transform="translate(0 0)" fill="none" stroke="#09f7fe" stroke-linecap="round" stroke-linejoin="round"
+                  stroke-miterlimit="10" stroke-width="3.5"/>
+            <circle id="Эллипс_18" cx="8.396" cy="8.396" r="8.396" transform="translate(59.567 29.526)" fill="none"
+                    stroke="#09f7fe" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10"
+                    stroke-width="3.5"/>
+            <path id="Контур_50" d="M35.8,24,31.7,34.853" transform="translate(32.167 22.318)" fill="none"
+                  stroke="#09f7fe" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10"
+                  stroke-width="3.5"/>
+            <circle id="Эллипс_19" cx="5.324" cy="5.324" r="5.324" transform="translate(56.495 56.761)" fill="none"
+                    stroke="#09f7fe" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10"
+                    stroke-width="3.5"/>
+            <path id="Контур_51" d="M34.944,19.9H24.5" transform="translate(24.623 18.022)" fill="none" stroke="#09f7fe"
+                  stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="3.5"/>
+            <circle id="Эллипс_20" cx="5.324" cy="5.324" r="5.324" transform="translate(38.474 32.598)" fill="none"
+                    stroke="#09f7fe" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10"
+                    stroke-width="3.5"/>
+            <path id="Контур_52" d="M36.7,20.772,43.867,13.4" transform="translate(37.406 11.211)" fill="none"
+                  stroke="#09f7fe" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10"
+                  stroke-width="3.5"/>
+            <circle id="Эллипс_21" cx="5.324" cy="5.324" r="5.324"
+                    transform="matrix(0.707, -0.707, 0.707, 0.707, 77.607, 20.708)" fill="none" stroke="#09f7fe"
+                    stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="3.5"/>
+            <path id="Контур_53" d="M36.7,22.8l7.167,7.372" transform="translate(37.406 21.06)" fill="none"
+                  stroke="#09f7fe" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10"
+                  stroke-width="3.5"/>
+            <circle id="Эллипс_22" cx="5.324" cy="5.324" r="5.324"
+                    transform="matrix(0.707, -0.707, 0.707, 0.707, 77.652, 55.155)" fill="none" stroke="#09f7fe"
+                    stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="3.5"/>
+            <path id="Контур_54" d="M34.572,20.772,27.2,13.4" transform="translate(27.452 11.211)" fill="none"
+                  stroke="#09f7fe" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10"
+                  stroke-width="3.5"/>
+            <circle id="Эллипс_23" cx="5.324" cy="5.324" r="5.324"
+                    transform="matrix(0.707, -0.707, 0.707, 0.707, 43.449, 20.669)" fill="none" stroke="#09f7fe"
+                    stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="3.5"/>
+            <path id="Контур_55"
+                  d="M64.827,69.359,62.984,68.13c-.41-.41-1.024-.819-1.229-1.433H25.715a8.907,8.907,0,0,1-1.229,1.433l-1.843,1.229A4.5,4.5,0,0,0,20.8,73.25v1.843a2.8,2.8,0,0,0,2.867,2.867H64.008a2.8,2.8,0,0,0,2.867-2.867V73.25a4.66,4.66,0,0,0-2.048-3.891Zm-3.891-4.3-4.1-9.829H30.425l-4.1,9.829A4.116,4.116,0,0,1,25.51,66.7H61.551C61.551,66.083,61.141,65.673,60.937,65.059ZM38.411,45.4H49.059"
+                  transform="translate(20.746 44.74)" fill="none" stroke="#09f7fe" stroke-linecap="round"
+                  stroke-linejoin="round" stroke-miterlimit="10" stroke-width="3.5"/>
+        </g>
+    </svg>
